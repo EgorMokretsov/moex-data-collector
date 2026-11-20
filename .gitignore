@@ -24,6 +24,7 @@ extracted/**
 logs/**
 !logs/.gitkeep
 *.part
+normalized/
 certs/**
 !certs/.gitkeep
 

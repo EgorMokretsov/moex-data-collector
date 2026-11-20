@@ -14,6 +14,7 @@ from app.markets import Market
 from app.records import MarketEvent
 
 MOSCOW = ZoneInfo("Europe/Moscow")
+PARSER_VERSION = "1"
 ACTION_KINDS = {0: "order_cancel", 1: "order_add", 2: "trade"}
 INTEGER = re.compile(r"[0-9]+", re.ASCII)
 DECIMAL = re.compile(r"[+-]?(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)", re.ASCII)

@@ -52,7 +52,7 @@ def connection_error_message(error: psycopg.Error, user: str) -> str:
                 "Enter the postgres password set during PostgreSQL installation."
             )
         return (
-            "PostgreSQL rejected the moex_app password from .env. "
+            f"PostgreSQL rejected the {user} password from .env. "
             "Check the existing application credentials; no password was reset."
         )
     if "no password supplied" in message:
